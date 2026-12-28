@@ -61,3 +61,7 @@ The repository includes deployment configuration; local edits do not update the 
 ## Design
 
 Warm off-white surfaces, muted green accents, editorial serif headings, and simple sans-serif body text keep the photographs central. Motion is limited to small interaction cues. The original content and media remain local to the project.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
